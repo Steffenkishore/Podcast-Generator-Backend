@@ -13,8 +13,9 @@ dotenv_1.default.config();
 const model = new google_genai_1.ChatGoogleGenerativeAI({
     model: "gemini-2.5-flash",
     temperature: 0.8,
-    apiKey: process.env.GOOGLE_API_KEY,
+    apiKey: process.env.GEMINI_API_KEY,
 });
+console.log(process.env.GEMINI_API_KEY);
 const generatePodcast = async (topic) => {
     try {
         const prompt = prompts_1.PromptTemplate.fromTemplate(podcastText_prompt_1.podcastPromptForText);

@@ -12,6 +12,8 @@ const model = new ChatGoogleGenerativeAI({
   apiKey: process.env.GEMINI_API_KEY,
 });
 
+console.log(process.env.GEMINI_API_KEY);
+
 export const generatePodcast = async (topic: string): Promise<string> => {
   try {
     const prompt = PromptTemplate.fromTemplate(podcastPromptForText);
