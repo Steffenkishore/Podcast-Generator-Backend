@@ -9,7 +9,7 @@ dotenv.config();
 const model = new ChatGoogleGenerativeAI({
   model: "gemini-2.5-flash",
   temperature: 0.8,
-  apiKey: process.env.GOOGLE_API_KEY,
+  apiKey: process.env.GEMINI_API_KEY,
 });
 
 export const generatePodcast = async (topic: string): Promise<string> => {
